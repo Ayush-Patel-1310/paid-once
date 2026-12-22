@@ -1,0 +1,12 @@
+{
+  "name": "paid-once",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Every captured payment becomes exactly one booking, even when the browser, the webhook or the network fails.",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo/simulate.ts"
+  }
+}
